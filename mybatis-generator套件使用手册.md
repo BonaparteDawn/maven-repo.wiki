@@ -65,7 +65,7 @@
     </plugins>
 </build>
 ```
-# 2、创建generatorConfig.xml文件（在src/main/resources文件夹下）
+# 2、创建generatorConfig.xml文件（在src/main/resources/META-INF/db文件夹下）
 ```javascript
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE generatorConfiguration PUBLIC "-//mybatis.org//DTD MyBatis Generator Configuration 1.0//EN" "http://mybatis.org/dtd/mybatis-generator-config_1_0.dtd" >
@@ -115,7 +115,7 @@
 	</context>
 </generatorConfiguration>
 ```
-# 3、创建mysql.properties文件（在src/main/resources文件夹下）
+# 3、创建mysql.properties文件（在src/main/resources/META-INF/db文件夹下）
 ```javascript
 db.driverClass=com.mysql.jdbc.Driver
 db.jdbcUrl=jdbc:mysql://127.0.0.1:3306/数据库名?&useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&tinyInt1isBit=false
