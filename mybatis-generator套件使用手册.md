@@ -99,7 +99,7 @@
 			<property name="constructorBased" value="false" />
 		</javaModelGenerator>
 		<!--生成SQLMAP文件 -->
-		<sqlMapGenerator targetPackage="META-INF.db.mapping" targetProject="src/main/resources">
+		<sqlMapGenerator targetPackage="META-INF.db.mapper" targetProject="src/main/resources">
 			<property name="enableSubPackages" value="true" />
 		</sqlMapGenerator>
 		<!--生成Dao文件 可以配置 type="XMLMAPPER"生成xml的dao实现 context id="DB2Tables" 修改targetRuntime="MyBatis3" -->
