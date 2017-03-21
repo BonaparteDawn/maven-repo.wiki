@@ -22,6 +22,7 @@
             <configuration>
                 <verbose>true</verbose>
                 <overwrite>true</overwrite>
+                <configurationFile>src/main/resources/META-INF/db/generatorConfig.xml</configurationFile>
             </configuration>
             <dependencies>
                 <dependency>
@@ -58,7 +59,7 @@
                 </execution>
             </executions>
             <configuration>
-                <path>generatorConfig.xml</path>
+                <path>META-INF/db/generatorConfig.xml</path>
             </configuration>
         </plugin>
     </plugins>
@@ -69,7 +70,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE generatorConfiguration PUBLIC "-//mybatis.org//DTD MyBatis Generator Configuration 1.0//EN" "http://mybatis.org/dtd/mybatis-generator-config_1_0.dtd" >
 <generatorConfiguration>
-	<properties resource="mysql.properties"></properties>
+	<properties resource="META-INF/db/mysql.properties"></properties>
 
 	<context id="member" targetRuntime="MyBatis3">
 		<!-- 配置内置的或者自定义的Plugin -->
