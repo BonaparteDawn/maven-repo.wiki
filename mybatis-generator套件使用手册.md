@@ -43,14 +43,14 @@
                 <dependency>
                     <groupId>github.bonapartedawn</groupId>
                     <artifactId>mybatis-plugin</artifactId>
-                    <version>1.0.1-RELEASE</version>
+                    <version>1.0.2-RELEASE</version>
                 </dependency>
             </dependencies>
         </plugin>
         <plugin>
             <groupId>github.bonapartedawn</groupId>
             <artifactId>mybatis-plugin</artifactId>
-            <version>1.0.1-RELEASE</version>
+            <version>1.0.2-RELEASE</version>
             <executions>
                 <execution>
                     <goals>
