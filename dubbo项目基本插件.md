@@ -1,4 +1,25 @@
-# 1、添加依赖
+# 1、添加配置属性
+```javascript
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <!--plugins version-->
+        <maven.dependency.plugin.version>2.8</maven.dependency.plugin.version>
+        <maven.jar.plugin.version>2.4</maven.jar.plugin.version>
+        <maven.resource.plugin.version>2.3</maven.resource.plugin.version>
+        <maven.source.plugin.version>2.1</maven.source.plugin.version>
+        <maven.gpg.plugin.version>1.6</maven.gpg.plugin.version>
+        <maven.javadoc.plugin.version>2.10.3</maven.javadoc.plugin.version>
+        <site.maven.plugin.version>0.11</site.maven.plugin.version>
+        <!--github私服发布配置-->
+        <github.global.server>github</github.global.server><!-- github server corresponds to entry in ~/.m2/settings.xml -->
+        <!--github拥有者-->
+        <github.owner.name>BonaparteDawn</github.owner.name>
+        <!--github仓库名称-->
+        <github.repository.name>maven-repo</github.repository.name>
+        <github.branch>master</github.branch>
+    </properties>
+```
+# 2、添加依赖
 ```javascript
         <!--dubbo套件-->
         <dependency>
@@ -29,27 +50,6 @@
             <artifactId>hessian</artifactId>
             <version>4.0.7</version>
         </dependency>
-```
-# 2、添加配置属性
-```javascript
-    <properties>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <!--plugins version-->
-        <maven.dependency.plugin.version>2.8</maven.dependency.plugin.version>
-        <maven.jar.plugin.version>2.4</maven.jar.plugin.version>
-        <maven.resource.plugin.version>2.3</maven.resource.plugin.version>
-        <maven.source.plugin.version>2.1</maven.source.plugin.version>
-        <maven.gpg.plugin.version>1.6</maven.gpg.plugin.version>
-        <maven.javadoc.plugin.version>2.10.3</maven.javadoc.plugin.version>
-        <site.maven.plugin.version>0.11</site.maven.plugin.version>
-        <!--github私服发布配置-->
-        <github.global.server>github</github.global.server><!-- github server corresponds to entry in ~/.m2/settings.xml -->
-        <!--github拥有者-->
-        <github.owner.name>BonaparteDawn</github.owner.name>
-        <!--github仓库名称-->
-        <github.repository.name>maven-repo</github.repository.name>
-        <github.branch>master</github.branch>
-    </properties>
 ```
 # 3、指定用于发布的github仓库位置
 
