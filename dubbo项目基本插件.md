@@ -1,6 +1,6 @@
 # 1、添加依赖
 ```javascript
-<!--dubbo套件-->
+        <!--dubbo套件-->
         <dependency>
             <groupId>com.alibaba</groupId>
             <artifactId>dubbo</artifactId>
