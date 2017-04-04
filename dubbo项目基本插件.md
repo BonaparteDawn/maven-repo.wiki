@@ -1,4 +1,36 @@
-# 1、添加配置属性
+# 1、添加依赖
+```javascript
+<!--dubbo套件-->
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>dubbo</artifactId>
+            <version>2.5.3</version>
+            <exclusions>
+                <!--不使用dubbo默认的插件-->
+                <exclusion>
+                    <groupId>org.springframework</groupId>
+                    <artifactId>spring</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <!--Zookeeper套件-->
+        <dependency>
+            <groupId>org.apache.zookeeper</groupId>
+            <artifactId>zookeeper</artifactId>
+            <version>3.4.6</version>
+        </dependency>
+        <dependency>
+            <groupId>com.github.sgroschupf</groupId>
+            <artifactId>zkclient</artifactId>
+            <version>0.1</version>
+        </dependency>
+        <dependency>
+            <groupId>com.caucho</groupId>
+            <artifactId>hessian</artifactId>
+            <version>4.0.7</version>
+        </dependency>
+```
+# 2、添加配置属性
 ```javascript
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -19,7 +51,7 @@
         <github.branch>master</github.branch>
     </properties>
 ```
-# 2、指定用于发布的github仓库位置
+# 3、指定用于发布的github仓库位置
 
 ```javascript
     <repositories>
@@ -29,7 +61,7 @@
         </repository>
     </repositories>
 ```
-# 3、添加构建插件
+# 4、添加构建插件
 ```javascript
     <build>
         <pluginManagement>
