@@ -17,7 +17,7 @@
         <github.branch>master</github.branch>
     </properties>
 ```
-# 2、指定仓库位置
+# 2、指定用于发布的github仓库位置
 
 ```javascript
     <repositories>
