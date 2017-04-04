@@ -12,7 +12,9 @@
         <site.maven.plugin.version>0.11</site.maven.plugin.version>
         <!--github私服发布配置-->
         <github.global.server>github</github.global.server><!-- github server corresponds to entry in ~/.m2/settings.xml -->
+        <!--github拥有者-->
         <github.owner.name>BonaparteDawn</github.owner.name>
+        <!--github仓库名称-->
         <github.repository.name>maven-repo</github.repository.name>
         <github.branch>master</github.branch>
     </properties>
